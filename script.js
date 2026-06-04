@@ -89,11 +89,11 @@
 
         const stop1 = document.createElementNS('http://www.w3.org/2000/svg', 'stop');
         stop1.setAttribute('offset', '0%');
-        stop1.setAttribute('stop-color', '#FF6B35');
+        stop1.setAttribute('stop-color', '#2563EB');
 
         const stop2 = document.createElementNS('http://www.w3.org/2000/svg', 'stop');
         stop2.setAttribute('offset', '100%');
-        stop2.setAttribute('stop-color', '#F7C948');
+        stop2.setAttribute('stop-color', '#60A5FA');
 
         gradient.appendChild(stop1);
         gradient.appendChild(stop2);
